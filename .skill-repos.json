@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "创建、编辑、同步、检查、测试并发布可编辑的 draw.io 图表。当用户明确要求 draw.io/diagrams.net，或需要架构图、ERD、UML、时序图、C4、SysML、BPMN、网络图、泳道图、ML 图、基础设施图，或想把代码/IaC/SQL/OpenAPI/AsyncAPI/Protobuf/GraphQL 转成图表，或需要对已有图表做查询、评审、对比、重设样式、保持同步、增加交互时自动启用。若需要的是「图表即代码」而非可编辑的 draw.io 文件，优先使用 Mermaid/PlantUML。"
+}
